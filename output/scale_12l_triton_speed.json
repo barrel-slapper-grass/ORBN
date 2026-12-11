@@ -1,0 +1,156 @@
+{
+  "8192": {
+    "orbn_v2_12l_triton": {
+      "ok": true,
+      "ms": 358.84,
+      "tok_per_sec": 22829.4,
+      "peak_vram_gb": 2.08
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": true,
+      "ms": 837.63,
+      "tok_per_sec": 9780.0,
+      "peak_vram_gb": 4.75
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": true,
+      "ms": 226.74,
+      "tok_per_sec": 36129.6,
+      "peak_vram_gb": 1.77
+    }
+  },
+  "16384": {
+    "orbn_v2_12l_triton": {
+      "ok": true,
+      "ms": 720.55,
+      "tok_per_sec": 22738.3,
+      "peak_vram_gb": 3.52
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": true,
+      "ms": 1368.69,
+      "tok_per_sec": 11970.6,
+      "peak_vram_gb": 3.7
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": true,
+      "ms": 599.54,
+      "tok_per_sec": 27327.5,
+      "peak_vram_gb": 2.18
+    }
+  },
+  "32768": {
+    "orbn_v2_12l_triton": {
+      "ok": true,
+      "ms": 1498.84,
+      "tok_per_sec": 21862.3,
+      "peak_vram_gb": 4.89
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": true,
+      "ms": 2946.27,
+      "tok_per_sec": 11121.9,
+      "peak_vram_gb": 5.3
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": true,
+      "ms": 1867.9,
+      "tok_per_sec": 17542.7,
+      "peak_vram_gb": 3.52
+    }
+  },
+  "65536": {
+    "orbn_v2_12l_triton": {
+      "ok": true,
+      "ms": 3097.08,
+      "tok_per_sec": 21160.6,
+      "peak_vram_gb": 6.61
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": true,
+      "ms": 6251.91,
+      "tok_per_sec": 10482.6,
+      "peak_vram_gb": 7.3
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": true,
+      "ms": 6350.33,
+      "tok_per_sec": 10320.1,
+      "peak_vram_gb": 6.35
+    }
+  },
+  "98304": {
+    "orbn_v2_12l_triton": {
+      "ok": true,
+      "ms": 5314.44,
+      "tok_per_sec": 18497.5,
+      "peak_vram_gb": 9.53
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": true,
+      "ms": 9810.05,
+      "tok_per_sec": 10020.7,
+      "peak_vram_gb": 10.08
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": true,
+      "ms": 13134.48,
+      "tok_per_sec": 7484.4,
+      "peak_vram_gb": 9.17
+    }
+  },
+  "131072": {
+    "orbn_v2_12l_triton": {
+      "ok": true,
+      "ms": 6320.89,
+      "tok_per_sec": 20736.3,
+      "peak_vram_gb": 12.43
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": true,
+      "ms": 12516.42,
+      "tok_per_sec": 10472.0,
+      "peak_vram_gb": 13.24
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": true,
+      "ms": 22883.66,
+      "tok_per_sec": 5727.8,
+      "peak_vram_gb": 12.0
+    }
+  },
+  "196608": {
+    "orbn_v2_12l_triton": {
+      "ok": true,
+      "ms": 11352.66,
+      "tok_per_sec": 17318.2,
+      "peak_vram_gb": 18.43
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": true,
+      "ms": 43223.07,
+      "tok_per_sec": 4548.7,
+      "peak_vram_gb": 19.53
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": true,
+      "ms": 49124.43,
+      "tok_per_sec": 4002.2,
+      "peak_vram_gb": 17.66
+    }
+  },
+  "262144": {
+    "orbn_v2_12l_triton": {
+      "ok": false,
+      "error": "OOM"
+    },
+    "orbn_v2_12l_pytorch": {
+      "ok": false,
+      "error": "OOM"
+    },
+    "modern_gpt_12l_fa2": {
+      "ok": false,
+      "error": "OOM"
+    }
+  }
+}
