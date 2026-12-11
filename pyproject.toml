@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbn-v2"
+version = "0.2.0"
+description = "ORBN v2: Bare-Essentials Transformer-Less 4D Octree Refined Basis Network"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "numpy",
+    "tiktoken",
+]
+accel = [
+    "triton",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["orbn_v2*"]
